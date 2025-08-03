@@ -1,8 +1,8 @@
-# Arteras Inc. - Steel Detailing Services Website
+# Indrasun - Steel Detailing Services Website
 
 ## Overview
 
-This is a professional website for Arteras Inc., a steel detailing services company. The application is built as a modern full-stack web application featuring a company portfolio, service offerings, project showcases, client testimonials, and a contact form system. The site serves as both a marketing platform and lead generation tool for the business.
+This is a professional website for Indrasun, a steel detailing services company. The application is built as a modern full-stack web application featuring a company portfolio, service offerings, project showcases, client testimonials, and a contact form system. The site serves as both a marketing platform and lead generation tool for the business.
 
 The application showcases steel detailing services including structural steel drawings, connection design, BIM modeling, and pre-engineered metal building (PEMB) services. It includes sections for company information, software capabilities, industry affiliations, project portfolio, and client feedback.
 
